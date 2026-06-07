@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Faiza Sultana Homemade Delights | Premium Handcrafted Foods</title>
+<meta name="description" content="Premium homemade chocolates, cakes, laddoos, cookies and festive hampers. Crafted with love, delivered with care across India and worldwide."/>
+<meta property="og:title" content="Faiza Sultana Homemade Delights"/>
+<meta property="og:description" content="Premium handcrafted homemade foods - chocolates, cakes, laddoos & gourmet delights."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#1a0a00"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Faiza Sultana Homemade Delights","email":"faiza.edu.2006@gmail.com","servesCuisine":"Indian","priceRange":"$$","description":"Premium homemade chocolates, cakes, laddoos and gourmet delights"}</script>
+<style>
+/* ===== VARIABLES ===== */
+:root {
+  --gold: #c9933a;
+  --gold2: #e8b86d;
+  --gold-light: #f5d58a;
+  --rose: #c97a6a;
+  --choc: #3d1c02;
+  --choc2: #5c2d0a;
+  --choc3: #7a3d14;
+  --cream: #fdf6ec;
+  --cream2: #f5e8d0;
+  --text: #1a0800;
+  --muted: #7a5a3a;
+  --bg: #1a0a00;
+  --bg2: #120700;
+  --surface: rgba(255,255,255,0.04);
+  --border: rgba(201,147,58,0.2);
+  --shadow: 0 20px 60px rgba(0,0,0,0.4);
+  --radius: 16px;
+  --transition: 0.4s cubic-bezier(0.16,1,0.3,1);
+}
+[data-theme="light"] {
+  --bg: #fdf6ec;
+  --bg2: #f5e8d0;
+  --surface: rgba(255,255,255,0.7);
+  --border: rgba(201,147,58,0.3);
+  --text: #1a0800;
+  --muted: #7a5a3a;
+  --shadow: 0 20px 60px rgba(61,28,2,0.15);
+}
+
+/* ===== RESET ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--cream);overflow-x:hidden;cursor:none;transition:background 0.4s,color 0.4s}
+[data-theme="light"] body{color:var(--text)}
+img{max-width:100%;display:block;object-fit:cover}
+a{text-decoration:none;color:inherit}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+
+/* ===== CURSOR ===== */
+#cursor{position:fixed;width:14px;height:14px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);transition:transform 0.1s,width 0.2s,height 0.2s;mix-blend-mode:difference}
+#cursor-ring{position:fixed;width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:transform 0.15s,opacity 0.2s;opacity:0.5}
+.cursor-expand #cursor{transform:translate(-50%,-50%) scale(2.5)}
+.cursor-expand #cursor-ring{transform:translate(-50%,-50%) scale(1.5);opacity:0.8}
+
+/* ===== SCROLL PROGRESS ===== */
+#progress-bar{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--rose));z-index:10000;transition:width 0.1s}
+
+/* ===== LOADER ===== */
+#loader{position:fixed;inset:0;background:var(--bg2);z-index:99997;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.8s,visibility 0.8s}
+#loader.hide{opacity:0;visibility:hidden}
+.loader-logo{font-family:'Cinzel',serif;font-size:clamp(1.5rem,4vw,2.5rem);font-weight:700;color:var(--gold);letter-spacing:0.1em;animation:loaderPulse 1.5s ease-in-out infinite}
+.loader-bar{width:200px;height:2px;background:rgba(201,147,58,0.2);border-radius:1px;margin-top:1.5rem;overflow:hidden}
+.loader-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));width:0;animation:loaderFill 2s ease forwards}
+@keyframes loaderPulse{0%,100%{opacity:0.5}50%{opacity:1}}
+@keyframes loaderFill{to{width:100%}}
+
+/* ===== PARTICLES CANVAS ===== */
+#particles-canvas{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:0.6}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.2rem 4vw;display:flex;align-items:center;justify-content:space-between;transition:background 0.4s,padding 0.3s,backdrop-filter 0.4s}
+nav.scrolled{background:rgba(26,10,0,0.85);backdrop-filter:blur(20px);padding:0.8rem 4vw;border-bottom:1px solid var(--border)}
+[data-theme="light"] nav.scrolled{background:rgba(253,246,236,0.9)}
+.nav-logo{font-family:'Cinzel',serif;font-size:1.1rem;font-weight:700;color:var(--gold);letter-spacing:0.08em;line-height:1.2}
+.nav-logo span{font-size:0.65rem;display:block;color:var(--gold2);letter-spacing:0.2em;font-weight:400}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--cream2);transition:color 0.3s;position:relative}
+[data-theme="light"] .nav-links a{color:var(--choc2)}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--gold);transition:width 0.3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:1rem}
+.theme-btn{width:38px;height:38px;border:1px solid var(--border);background:transparent;border-radius:50%;cursor:none;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background 0.3s,border-color 0.3s}
+.theme-btn:hover{background:var(--gold-light);border-color:var(--gold)}
+.nav-cta{font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.6rem 1.5rem;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;border:none;cursor:none;font-weight:700;transition:transform 0.3s,box-shadow 0.3s;position:relative;overflow:hidden}
+.nav-cta::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,0.2);transform:translateX(-100%) skewX(-15deg);transition:transform 0.4s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,147,58,0.4)}
+.nav-cta:hover::after{transform:translateX(150%) skewX(-15deg)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:none;padding:5px}
+.hamburger span{width:24px;height:2px;background:var(--gold);transition:transform 0.3s,opacity 0.3s;display:block}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%, rgba(201,147,58,0.15) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(201,122,106,0.1) 0%, transparent 50%), linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%)}
+[data-theme="light"] .hero-bg{background:radial-gradient(ellipse at 30% 50%, rgba(201,147,58,0.2) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(201,122,106,0.15) 0%, transparent 50%), linear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%)}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:50%;object-fit:cover;opacity:0.25;filter:sepia(0.3)}
+.hero-content{position:relative;z-index:2;padding:8rem 4vw 4rem;max-width:680px}
+.hero-tag{display:inline-flex;align-items:center;gap:0.6rem;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,147,58,0.35);padding:0.45rem 1.2rem;border-radius:100px;background:rgba(201,147,58,0.08);margin-bottom:2rem;animation:fadeDown 0.8s ease both}
+.hero-tag::before{content:'✦';font-size:0.5rem}
+h1.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.1;font-weight:700;margin-bottom:1.5rem;animation:fadeUp 0.9s 0.1s ease both}
+h1.hero-title em{font-style:italic;color:var(--gold2);position:relative;display:inline-block}
+.hero-sub{font-size:clamp(0.9rem,1.5vw,1.1rem);color:rgba(245,232,208,0.7);line-height:1.8;margin-bottom:3rem;animation:fadeUp 0.9s 0.2s ease both;max-width:520px}
+[data-theme="light"] .hero-sub{color:var(--choc2)}
+.hero-btns{display:flex;gap:1.2rem;flex-wrap:wrap;animation:fadeUp 0.9s 0.3s ease both}
+.btn-gold{display:inline-flex;align-items:center;gap:0.6rem;padding:1rem 2.2rem;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;font-family:'Cinzel',serif;font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;border:none;cursor:none;position:relative;overflow:hidden;transition:transform 0.3s,box-shadow 0.3s}
+.btn-gold::before{content:'';position:absolute;top:50%;left:50%;width:0;height:0;background:rgba(255,255,255,0.25);border-radius:50%;transform:translate(-50%,-50%);transition:width 0.5s,height 0.5s}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(201,147,58,0.45)}
+.btn-gold:active::before{width:300px;height:300px}
+.btn-outline-gold{display:inline-flex;align-items:center;gap:0.6rem;padding:1rem 2.2rem;border:1.5px solid rgba(201,147,58,0.5);color:var(--gold);font-family:'Cinzel',serif;font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;cursor:none;transition:background 0.3s,border-color 0.3s,transform 0.3s}
+.btn-outline-gold:hover{background:rgba(201,147,58,0.1);border-color:var(--gold);transform:translateY(-3px)}
+.floating-items{position:absolute;right:5vw;top:50%;transform:translateY(-50%);z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;animation:floatIn 1s 0.5s ease both}
+.float-card{width:140px;height:140px;border-radius:20px;overflow:hidden;border:1.5px solid rgba(201,147,58,0.2);box-shadow:0 20px 60px rgba(0,0,0,0.5);animation:floatUp 4s ease-in-out infinite;backdrop-filter:blur(10px)}
+.float-card:nth-child(2){animation-delay:-1s;margin-top:2rem}
+.float-card:nth-child(3){animation-delay:-2s}
+.float-card:nth-child(4){animation-delay:-3s;margin-top:2rem}
+.float-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.float-card:hover img{transform:scale(1.1)}
+@keyframes floatUp{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes floatIn{from{opacity:0;transform:translateY(-40px) scale(0.9)}to{opacity:1;transform:translateY(-50%)}}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:0.4rem;animation:fadeIn 1s 1.2s ease both;opacity:0}
+.scroll-line{width:1px;height:50px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollAnim 2s ease-in-out infinite}
+@keyframes scrollAnim{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.scroll-txt{font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold)}
+
+/* ===== SECTIONS ===== */
+section{padding:7rem 4vw;position:relative;z-index:1}
+.section-label{font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:0.8rem;margin-bottom:0.7rem}
+.section-label::before,.section-label::after{content:'✦';font-size:0.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.2;margin-bottom:1.2rem}
+.section-title em{color:var(--gold2);font-style:italic}
+.section-sub{color:rgba(245,232,208,0.6);max-width:550px;line-height:1.8;font-size:0.95rem}
+[data-theme="light"] .section-sub{color:var(--choc2)}
+.text-center{text-align:center}
+.text-center .section-label{justify-content:center}
+.text-center .section-sub{margin:0 auto}
+.divider{width:80px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:1.5rem auto}
+
+/* ===== REVEAL ===== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s,transform 0.7s}
+.reveal.visible{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:opacity 0.7s,transform 0.7s}
+.reveal-left.visible{opacity:1;transform:none}
+.reveal-right{opacity:0;transform:translateX(30px);transition:opacity 0.7s,transform 0.7s}
+.reveal-right.visible{opacity:1;transform:none}
+.reveal-zoom{opacity:0;transform:scale(0.9);transition:opacity 0.7s,transform 0.7s}
+.reveal-zoom.visible{opacity:1;transform:none}
+
+/* ===== ABOUT ===== */
+.about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1200px;margin:0 auto}
+.about-img-wrap{position:relative}
+.about-img-main{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform-style:preserve-3d}
+.about-img-main img{width:100%;height:500px;object-fit:cover;transition:transform 0.5s}
+.about-img-main:hover img{transform:scale(1.05)}
+.about-img-badge{position:absolute;bottom:-1.5rem;right:-1.5rem;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;padding:1.5rem 2rem;border-radius:var(--radius);text-align:center;box-shadow:0 10px 30px rgba(201,147,58,0.4)}
+.about-img-badge .num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;line-height:1}
+.about-img-badge .lbl{font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;font-weight:600}
+.about-text .section-label{justify-content:flex-start}
+.about-text .section-label::after{display:none}
+.about-text p{color:rgba(245,232,208,0.7);line-height:1.9;font-size:0.95rem;margin-bottom:1.5rem}
+[data-theme="light"] .about-text p{color:var(--choc2)}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.feat-item{display:flex;align-items:center;gap:0.7rem;font-size:0.82rem;color:var(--gold2)}
+.feat-item::before{content:'✓';width:22px;height:22px;background:rgba(201,147,58,0.15);border:1px solid rgba(201,147,58,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;color:var(--gold);flex-shrink:0}
+
+/* ===== CATEGORIES ===== */
+.categories{background:var(--bg)}
+.cats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:4rem;max-width:1300px;margin-left:auto;margin-right:auto}
+.cat-card{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface);backdrop-filter:blur(10px);position:relative;cursor:none;transition:transform 0.4s,box-shadow 0.4s,border-color 0.4s}
+.cat-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(201,147,58,0.08),transparent);opacity:0;transition:opacity 0.4s;z-index:1}
+.cat-card:hover{transform:translateY(-8px);box-shadow:0 30px 80px rgba(0,0,0,0.5),0 0 30px rgba(201,147,58,0.15);border-color:rgba(201,147,58,0.4)}
+.cat-card:hover::before{opacity:1}
+.cat-card-img{height:200px;overflow:hidden;position:relative}
+.cat-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.cat-card:hover .cat-card-img img{transform:scale(1.08)}
+.cat-card-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,10,0,0.7),transparent)}
+.cat-card-body{padding:1.5rem;position:relative;z-index:2}
+.cat-icon{font-size:2rem;margin-bottom:0.7rem}
+.cat-name{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--gold2);margin-bottom:0.4rem}
+.cat-desc{font-size:0.78rem;color:rgba(245,232,208,0.6);line-height:1.7}
+[data-theme="light"] .cat-desc{color:var(--choc2)}
+.cat-link{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-top:1rem;transition:gap 0.3s}
+.cat-card:hover .cat-link{gap:0.7rem}
+
+/* ===== PRODUCTS ===== */
+.products{background:var(--bg2)}
+.products-slider{position:relative;overflow:hidden;margin-top:4rem}
+.products-track{display:flex;gap:1.5rem;transition:transform 0.5s cubic-bezier(0.16,1,0.3,1)}
+.product-card{min-width:320px;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface);backdrop-filter:blur(10px);flex-shrink:0;cursor:none;transition:transform 0.4s,box-shadow 0.4s,border-color 0.4s;position:relative}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 25px 70px rgba(0,0,0,0.5);border-color:rgba(201,147,58,0.4)}
+.product-badge{position:absolute;top:1rem;left:1rem;z-index:2;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px}
+.product-img{height:220px;overflow:hidden;position:relative}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.product-card:hover .product-img img{transform:scale(1.07)}
+.shine-overlay{position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,0.08) 50%,transparent 60%);transform:translateX(-100%);transition:transform 0s}
+.product-card:hover .shine-overlay{transform:translateX(200%);transition:transform 0.6s}
+.product-body{padding:1.5rem}
+.product-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--cream);margin-bottom:0.3rem}
+[data-theme="light"] .product-name{color:var(--choc)}
+.product-desc{font-size:0.75rem;color:rgba(245,232,208,0.55);line-height:1.7;margin-bottom:1rem}
+[data-theme="light"] .product-desc{color:var(--choc2)}
+.product-footer{display:flex;align-items:center;justify-content:space-between}
+.product-price{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--gold);font-weight:700}
+.product-price span{font-size:0.65rem;color:var(--muted);text-decoration:line-through;display:block;font-family:'Poppins',sans-serif;font-weight:400}
+.add-btn{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.5rem 1.1rem;background:transparent;border:1px solid rgba(201,147,58,0.4);color:var(--gold);cursor:none;border-radius:4px;transition:background 0.3s,border-color 0.3s}
+.add-btn:hover{background:rgba(201,147,58,0.15);border-color:var(--gold)}
+.slider-nav{display:flex;gap:0.8rem;justify-content:center;margin-top:2.5rem}
+.slider-btn{width:44px;height:44px;border:1px solid rgba(201,147,58,0.35);background:transparent;border-radius:50%;cursor:none;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1.1rem;transition:background 0.3s,border-color 0.3s,transform 0.3s}
+.slider-btn:hover{background:var(--gold);color:#1a0800;border-color:var(--gold);transform:scale(1.1)}
+
+/* ===== WHY CHOOSE ===== */
+.why{background:var(--bg)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:4rem;max-width:1200px;margin-left:auto;margin-right:auto}
+.why-card{text-align:center;padding:2.5rem 1.5rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);backdrop-filter:blur(10px);transition:transform 0.4s,box-shadow 0.4s,border-color 0.4s;cursor:none;position:relative;overflow:hidden}
+.why-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform 0.4s}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,0,0,0.4);border-color:rgba(201,147,58,0.3)}
+.why-card:hover::after{transform:scaleX(1)}
+.why-icon{font-size:2.2rem;margin-bottom:1.2rem;display:block}
+.why-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--gold2);margin-bottom:0.5rem}
+.why-text{font-size:0.78rem;color:rgba(245,232,208,0.55);line-height:1.7}
+[data-theme="light"] .why-text{color:var(--choc2)}
+
+/* ===== DELIVERY ===== */
+.delivery{background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%)}
+.delivery-inner{max-width:1100px;margin:0 auto}
+.delivery-map-wrap{margin-top:4rem;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:rgba(255,255,255,0.02);padding:3rem;backdrop-filter:blur(10px)}
+.delivery-map{font-family:'Poppins',sans-serif;font-size:4rem;text-align:center;padding:2rem 0;letter-spacing:1rem;animation:mapPulse 3s ease-in-out infinite}
+@keyframes mapPulse{0%,100%{opacity:0.7}50%{opacity:1}}
+.country-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}
+.country-pill{display:flex;align-items:center;gap:0.5rem;padding:0.5rem 1.2rem;border:1px solid var(--border);border-radius:100px;font-size:0.72rem;background:rgba(201,147,58,0.06);color:var(--gold2);transition:background 0.3s,transform 0.3s}
+.country-pill:hover{background:rgba(201,147,58,0.15);transform:scale(1.05)}
+.delivery-highlight{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem}
+.del-box{padding:2rem;border:1px solid var(--border);border-radius:var(--radius);text-align:center;background:var(--surface)}
+.del-box .big{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--gold)}
+.del-box .sm{font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(245,232,208,0.5);margin-top:0.3rem}
+
+/* ===== REVIEWS ===== */
+.reviews{background:var(--bg2)}
+.reviews-track-wrap{overflow:hidden;margin-top:4rem}
+.reviews-track{display:flex;gap:1.5rem;transition:transform 0.5s cubic-bezier(0.16,1,0.3,1)}
+.review-card{min-width:350px;padding:2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);backdrop-filter:blur(10px);flex-shrink:0;position:relative;overflow:hidden}
+.review-card::before{content:'"';position:absolute;top:-0.5rem;right:1.5rem;font-family:'Playfair Display',serif;font-size:6rem;color:rgba(201,147,58,0.1);line-height:1;pointer-events:none}
+.review-stars{color:var(--gold);font-size:0.9rem;margin-bottom:1rem;letter-spacing:0.2em}
+.review-text{font-family:'Playfair Display',serif;font-size:1rem;font-style:italic;line-height:1.8;color:rgba(245,232,208,0.8);margin-bottom:1.5rem}
+[data-theme="light"] .review-text{color:var(--choc)}
+.review-author{display:flex;align-items:center;gap:1rem}
+.review-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--rose));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#1a0800}
+.review-name{font-size:0.85rem;font-weight:600;color:var(--gold2)}
+.review-loc{font-size:0.7rem;color:rgba(245,232,208,0.5)}
+
+/* ===== GALLERY ===== */
+.gallery{background:var(--bg)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:1rem;margin-top:4rem;max-width:1200px;margin-left:auto;margin-right:auto}
+.gallery-item{border-radius:var(--radius);overflow:hidden;position:relative;cursor:none;border:1px solid var(--border)}
+.gallery-item:nth-child(1),.gallery-item:nth-child(4){grid-row:span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-overlay{position:absolute;inset:0;background:rgba(26,10,0,0.5);opacity:0;transition:opacity 0.3s;display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+.gallery-item:hover .gallery-overlay{opacity:1}
+
+/* ===== LIGHTBOX ===== */
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9000;display:none;align-items:center;justify-content:center;backdrop-filter:blur(10px)}
+#lightbox.open{display:flex}
+#lightbox img{max-width:90vw;max-height:85vh;border-radius:var(--radius);box-shadow:0 40px 100px rgba(0,0,0,0.8)}
+#lightbox-close{position:absolute;top:1.5rem;right:1.5rem;font-size:2rem;color:var(--cream);cursor:none;background:rgba(255,255,255,0.1);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.2);transition:background 0.3s}
+#lightbox-close:hover{background:rgba(255,255,255,0.2)}
+
+/* ===== ORDER PROCESS ===== */
+.order-process{background:var(--bg2)}
+.process-steps{display:flex;gap:0;margin-top:5rem;max-width:1100px;margin-left:auto;margin-right:auto;position:relative;flex-wrap:wrap}
+.process-steps::before{content:'';position:absolute;top:3rem;left:5%;right:5%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.step-item{flex:1;min-width:140px;text-align:center;padding:0 1rem;position:relative}
+.step-num{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;box-shadow:0 10px 30px rgba(201,147,58,0.4);transition:transform 0.3s,box-shadow 0.3s}
+.step-item:hover .step-num{transform:scale(1.15);box-shadow:0 15px 40px rgba(201,147,58,0.6)}
+.step-icon{font-size:1.8rem;margin-bottom:0.8rem;display:block}
+.step-name{font-family:'Playfair Display',serif;font-size:0.9rem;font-weight:700;color:var(--gold2);margin-bottom:0.3rem}
+.step-desc{font-size:0.72rem;color:rgba(245,232,208,0.5);line-height:1.6}
+
+/* ===== FAQ ===== */
+.faq{background:var(--bg)}
+.faq-list{max-width:750px;margin:4rem auto 0;display:flex;flex-direction:column;gap:0.8rem}
+.faq-item{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface);backdrop-filter:blur(10px)}
+.faq-q{padding:1.5rem;display:flex;align-items:center;justify-content:space-between;cursor:none;transition:background 0.3s}
+.faq-q:hover{background:rgba(201,147,58,0.05)}
+.faq-q-text{font-family:'Playfair Display',serif;font-size:0.98rem;font-weight:600;color:var(--cream)}
+[data-theme="light"] .faq-q-text{color:var(--choc)}
+.faq-icon{width:28px;height:28px;border:1px solid rgba(201,147,58,0.35);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0;transition:transform 0.3s,background 0.3s}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--gold);color:#1a0800;border-color:var(--gold)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.3s}
+.faq-item.open .faq-a{max-height:300px;padding:0 1.5rem 1.5rem}
+.faq-a p{font-size:0.85rem;color:rgba(245,232,208,0.65);line-height:1.8}
+[data-theme="light"] .faq-a p{color:var(--choc2)}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--bg2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;max-width:1100px;margin:4rem auto 0;align-items:start}
+.contact-info .section-label{justify-content:flex-start}
+.contact-info .section-label::after{display:none}
+.contact-details{margin-top:2.5rem;display:flex;flex-direction:column;gap:1.5rem}
+.contact-detail-item{display:flex;align-items:center;gap:1.2rem}
+.cd-icon{width:48px;height:48px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;background:rgba(201,147,58,0.06);flex-shrink:0}
+.cd-label{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem}
+.cd-value{font-size:0.9rem;color:var(--cream)}
+[data-theme="light"] .cd-value{color:var(--choc)}
+.cd-value a{color:var(--gold);transition:opacity 0.3s}
+.cd-value a:hover{opacity:0.75}
+.contact-form-wrap{border:1px solid var(--border);border-radius:var(--radius);padding:2.5rem;background:rgba(255,255,255,0.03);backdrop-filter:blur(20px)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:0.9rem 1.2rem;background:rgba(255,255,255,0.05);border:1px solid rgba(201,147,58,0.2);border-radius:8px;color:var(--cream);font-family:'Poppins',sans-serif;font-size:0.85rem;outline:none;transition:border-color 0.3s,background 0.3s}
+[data-theme="light"] .form-group input,[data-theme="light"] .form-group textarea,[data-theme="light"] .form-group select{color:var(--choc);background:rgba(255,255,255,0.6)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold);background:rgba(201,147,58,0.05)}
+.form-group textarea{height:120px;resize:none}
+.form-group select option{background:var(--choc);color:var(--cream)}
+
+/* ===== FOOTER ===== */
+footer{background:var(--bg2);border-top:1px solid var(--border);padding:5rem 4vw 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;margin-bottom:4rem;max-width:1200px;margin-left:auto;margin-right:auto}
+.footer-brand .nav-logo{font-size:1.2rem}
+.footer-brand p{font-size:0.82rem;color:rgba(245,232,208,0.55);line-height:1.8;margin-top:1rem;max-width:260px}
+[data-theme="light"] .footer-brand p{color:var(--choc2)}
+.footer-title{font-family:'Playfair Display',serif;font-size:0.9rem;font-weight:700;color:var(--gold2);margin-bottom:1.2rem;letter-spacing:0.05em}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:0.6rem}
+.footer-links a{font-size:0.8rem;color:rgba(245,232,208,0.55);transition:color 0.3s}
+[data-theme="light"] .footer-links a{color:var(--choc2)}
+.footer-links a:hover{color:var(--gold)}
+.social-icons{display:flex;gap:0.8rem;margin-top:1.5rem}
+.social-icon{width:38px;height:38px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:var(--muted);transition:background 0.3s,border-color 0.3s,color 0.3s;cursor:none}
+.social-icon:hover{background:rgba(201,147,58,0.15);border-color:var(--gold);color:var(--gold)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;max-width:1200px;margin:0 auto}
+.footer-copy{font-size:0.75rem;color:rgba(245,232,208,0.4)}
+[data-theme="light"] .footer-copy{color:var(--choc2)}
+.footer-love{font-size:0.75rem;color:rgba(245,232,208,0.4);display:flex;align-items:center;gap:0.4rem}
+.footer-love span{color:var(--rose)}
+
+/* ===== BACK TO TOP ===== */
+#back-top{position:fixed;bottom:2rem;right:2rem;width:46px;height:46px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a0800;border:none;border-radius:50%;cursor:none;display:flex;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:0 8px 25px rgba(201,147,58,0.4);transform:translateY(100px);opacity:0;transition:transform 0.4s,opacity 0.4s;z-index:500}
+#back-top.show{transform:none;opacity:1}
+
+/* ===== MOBILE MENU ===== */
+.mobile-menu{position:fixed;inset:0;background:rgba(26,10,0,0.97);backdrop-filter:blur(20px);z-index:998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transform:translateX(100%);transition:transform 0.4s cubic-bezier(0.16,1,0.3,1)}
+.mobile-menu.open{transform:none}
+.mobile-menu a{font-family:'Cinzel',serif;font-size:1.5rem;letter-spacing:0.1em;color:var(--cream2);transition:color 0.3s}
+.mobile-menu a:hover{color:var(--gold)}
+
+/* ===== KEYFRAMES ===== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-15px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+
+/* ===== SPARKLES ===== */
+.sparkle{position:fixed;pointer-events:none;z-index:2;animation:sparkleFade 1.2s ease forwards}
+@keyframes sparkleFade{0%{opacity:1;transform:scale(1) rotate(0deg)}100%{opacity:0;transform:scale(0) rotate(180deg)}}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .floating-items{display:none}
+  .gallery-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:768px){
+  nav{padding:1rem 4vw}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero-content{max-width:100%}
+  section{padding:5rem 5vw}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-item:nth-child(1),.gallery-item:nth-child(4){grid-row:span 1}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .form-row{grid-template-columns:1fr}
+  .delivery-highlight{grid-template-columns:1fr}
+  .process-steps::before{display:none}
+  .cats-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .cats-grid,.why-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-item:nth-child(1),.gallery-item:nth-child(4){grid-row:span 1}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">Faiza Sultana</div>
+  <div style="font-size:0.65rem;letter-spacing:0.3em;color:var(--gold);margin-top:0.3rem;text-transform:uppercase">Homemade Delights</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div id="progress-bar"></div>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- BACK TO TOP -->
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <div id="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightbox-img" src="" alt="Gallery"/>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#categories" onclick="closeMobile()">Products</a>
+  <a href="#featured" onclick="closeMobile()">Featured</a>
+  <a href="#reviews" onclick="closeMobile()">Reviews</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Faiza Sultana<span>Homemade Delights</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#categories">Products</a></li>
+    <li><a href="#featured">Featured</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-btn" id="themeToggle" title="Toggle theme">🌙</button>
+    <a href="#contact" class="nav-cta">Order Now</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <img class="hero-img" src="https://images.unsplash.com/photo-1549312194-a2a25b8b0fe9?w=1400&auto=format" alt="Homemade Sweets" loading="lazy"/>
+  <div class="hero-content">
+    <div class="hero-tag">Premium Homemade Delights Since 2020</div>
+    <h1 class="hero-title">Crafted With <em>Love</em>,<br/>Delivered With Care</h1>
+    <p class="hero-sub">Premium Homemade Chocolates, Cakes, Laddoos & Gourmet Delights — handcrafted with the finest ingredients and delivered to your doorstep across India & worldwide.</p>
+    <div class="hero-btns">
+      <a href="#categories" class="btn-gold">✦ Explore Collection</a>
+      <a href="#contact" class="btn-outline-gold">Order Now →</a>
+    </div>
+  </div>
+  <div class="floating-items">
+    <div class="float-card"><img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?w=300&auto=format" alt="Chocolate"/></div>
+    <div class="float-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&auto=format" alt="Cake"/></div>
+    <div class="float-card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300&auto=format" alt="Cookies"/></div>
+    <div class="float-card"><img src="https://images.unsplash.com/photo-1607920592519-bab2a80efd8a?w=300&auto=format" alt="Sweets"/></div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="scroll-txt">Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-img-wrap reveal-left">
+      <div class="about-img-main">
+        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700&auto=format" alt="Homemade Baking" loading="lazy"/>
+      </div>
+      <div class="about-img-badge">
+        <div class="num">100%</div>
+        <div class="lbl">Homemade</div>
+      </div>
+    </div>
+    <div class="about-text reveal-right">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">Homemade Goodness,<br/><em>Premium Experience</em></h2>
+      <p>Faiza Sultana Homemade Delights specializes in handcrafted homemade foods made with premium ingredients, traditional recipes, and unmatched care.</p>
+      <p>Every product is freshly prepared to bring joy, taste, and quality to every customer. From the finest Belgian chocolates to authentic Indian laddoos — each bite tells a story of love, passion, and culinary heritage.</p>
+      <div class="about-features">
+        <div class="feat-item">Fresh Ingredients Daily</div>
+        <div class="feat-item">Traditional Recipes</div>
+        <div class="feat-item">Hygienic Preparation</div>
+        <div class="feat-item">Premium Packaging</div>
+        <div class="feat-item">Custom Orders</div>
+        <div class="feat-item">Pan India Delivery</div>
+        <div class="feat-item">International Shipping</div>
+        <div class="feat-item">Secure Payments</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories">
+  <div class="text-center reveal">
+    <div class="section-label">Our Collections</div>
+    <h2 class="section-title">Discover Our <em>Premium</em> Range</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Every category is a world of flavour, crafted with love and the finest ingredients.</p>
+  </div>
+  <div class="cats-grid">
+    <div class="cat-card reveal" style="transition-delay:0.05s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?w=500&auto=format" alt="Chocolates" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🍫</div>
+        <div class="cat-name">Homemade Chocolates</div>
+        <div class="cat-desc">Belgian couverture, dark, milk & white chocolate creations handcrafted to perfection.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.1s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format" alt="Cakes" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🎂</div>
+        <div class="cat-name">Designer Cakes</div>
+        <div class="cat-desc">Custom celebration cakes, truffle cakes, and tier cakes for every special occasion.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.15s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1607920592519-bab2a80efd8a?w=500&auto=format" alt="Laddoos" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🟠</div>
+        <div class="cat-name">Traditional Laddoos</div>
+        <div class="cat-desc">Authentic besan, boondi, motichoor and dry fruit laddoos made with pure ghee.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.2s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&auto=format" alt="Cookies" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🍪</div>
+        <div class="cat-name">Artisan Cookies</div>
+        <div class="cat-desc">Butter cookies, almond biscotti, chocolate chip, and seasonal specialty cookies.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.25s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=500&auto=format" alt="Dry Fruits" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🥜</div>
+        <div class="cat-name">Dry Fruit Collections</div>
+        <div class="cat-desc">Premium Kashmiri dry fruits, nut medleys and roasted assortments in luxury packaging.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.3s">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1549488497-1ba50da3b5d5?w=500&auto=format" alt="Gift Hampers" loading="lazy"/>
+        <div class="cat-card-img-overlay"></div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-icon">🎁</div>
+        <div class="cat-name">Festive Gift Hampers</div>
+        <div class="cat-desc">Curated luxury hampers for Diwali, Eid, Christmas, birthdays & corporate gifting.</div>
+        <div class="cat-link">Explore ↗</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products" id="featured">
+  <div class="text-center reveal">
+    <div class="section-label">Best Sellers</div>
+    <h2 class="section-title">Featured <em>Delights</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Our most loved creations, freshly made and beautifully presented.</p>
+  </div>
+  <div class="products-slider reveal">
+    <div class="products-track" id="productsTrack">
+      <div class="product-card">
+        <div class="product-badge">Best Seller</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?w=500&auto=format" alt="Belgian Chocolate Box" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Belgian Chocolate Box</div>
+          <div class="product-desc">Assorted premium Belgian chocolates with ganache, praline and caramel fillings.</div>
+          <div class="product-footer">
+            <div class="product-price">₹699<span>₹899</span></div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-badge">Premium</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1607920592519-bab2a80efd8a?w=500&auto=format" alt="Dry Fruit Laddoo" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Dry Fruit Laddoo</div>
+          <div class="product-desc">Nutrient-rich laddoos packed with almonds, cashews, pistachios & pure ghee.</div>
+          <div class="product-footer">
+            <div class="product-price">₹549<span>₹699</span></div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-badge">Fan Favourite</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format" alt="Chocolate Truffle Cake" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Chocolate Truffle Cake</div>
+          <div class="product-desc">Rich dark chocolate sponge layered with velvety truffle ganache and cocoa glaze.</div>
+          <div class="product-footer">
+            <div class="product-price">₹1,299<span>₹1,599</span></div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-badge">New</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&auto=format" alt="Almond Cookies" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Almond Cookies</div>
+          <div class="product-desc">Crispy, buttery almond cookies dusted with powdered sugar, packed in gift tins.</div>
+          <div class="product-footer">
+            <div class="product-price">₹449<span>₹549</span></div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-badge">Luxury</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1549488497-1ba50da3b5d5?w=500&auto=format" alt="Premium Festive Hamper" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Premium Festive Hamper</div>
+          <div class="product-desc">Curated box featuring chocolates, laddoos, dry fruits & cookies in luxury packaging.</div>
+          <div class="product-footer">
+            <div class="product-price">₹2,499<span>₹2,999</span></div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-badge">Custom</div>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500&auto=format" alt="Celebration Cake" loading="lazy"/>
+          <div class="shine-overlay"></div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Customized Celebration Cake</div>
+          <div class="product-desc">Fully personalized cakes for birthdays, weddings & anniversaries — your design, our craft.</div>
+          <div class="product-footer">
+            <div class="product-price">₹1,599+</div>
+            <button class="add-btn" onclick="alert('Contact us to order!')">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slider-nav">
+    <button class="slider-btn" id="prevBtn">←</button>
+    <button class="slider-btn" id="nextBtn">→</button>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="text-center reveal">
+    <div class="section-label">Our Promise</div>
+    <h2 class="section-title">Why Choose <em>Us?</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal" style="transition-delay:0.05s"><span class="why-icon">🏠</span><div class="why-title">100% Homemade</div><div class="why-text">Every product prepared at home with traditional methods and genuine care.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.1s"><span class="why-icon">🌿</span><div class="why-title">Fresh Ingredients</div><div class="why-text">Premium quality, fresh ingredients sourced daily for unmatched taste.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.15s"><span class="why-icon">✨</span><div class="why-title">Hygienic Preparation</div><div class="why-text">Strict hygiene standards maintained throughout the preparation process.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.2s"><span class="why-icon">🎀</span><div class="why-title">Premium Packaging</div><div class="why-text">Luxury gift-worthy packaging that makes every product feel special.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.25s"><span class="why-icon">🚚</span><div class="why-title">Pan India Delivery</div><div class="why-text">Reliable delivery to every corner of India with safe packaging.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.3s"><span class="why-icon">✈️</span><div class="why-title">International Shipping</div><div class="why-text">Worldwide export available for the Indian diaspora craving home flavours.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.35s"><span class="why-icon">🎨</span><div class="why-title">Custom Orders</div><div class="why-text">Fully personalised creations for weddings, festivals and corporate gifts.</div></div>
+    <div class="why-card reveal" style="transition-delay:0.4s"><span class="why-icon">🔒</span><div class="why-title">Secure Payments</div><div class="why-text">Multiple safe payment options with complete transaction security.</div></div>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="delivery" id="delivery">
+  <div class="delivery-inner">
+    <div class="text-center reveal">
+      <div class="section-label">We Deliver Everywhere</div>
+      <h2 class="section-title">Reaching Your <em>Doorstep</em></h2>
+      <div class="divider"></div>
+      <p class="section-sub">From the streets of Mumbai to homes in New York — taste knows no boundaries.</p>
+    </div>
+    <div class="delivery-map-wrap reveal">
+      <div class="delivery-map">🇮🇳 🇺🇸 🇬🇧 🇦🇺 🇦🇪 🇸🇬 🇩🇪 🇫🇷 🇨🇦</div>
+      <div class="country-grid">
+        <span class="country-pill">🇮🇳 India — Pan India</span>
+        <span class="country-pill">🇺🇸 USA</span>
+        <span class="country-pill">🇬🇧 United Kingdom</span>
+        <span class="country-pill">🇦🇺 Australia</span>
+        <span class="country-pill">🇦🇪 UAE</span>
+        <span class="country-pill">🇸🇬 Singapore</span>
+        <span class="country-pill">🇩🇪 Germany</span>
+        <span class="country-pill">🇫🇷 France</span>
+        <span class="country-pill">🇨🇦 Canada</span>
+        <span class="country-pill">🌍 More on request</span>
+      </div>
+      <div class="delivery-highlight" style="margin-top:2rem">
+        <div class="del-box">
+          <div class="big">500+</div>
+          <div class="sm">Cities Across India</div>
+        </div>
+        <div class="del-box">
+          <div class="big">9+</div>
+          <div class="sm">Countries Served</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="text-center reveal">
+    <div class="section-label">Customer Love</div>
+    <h2 class="section-title">What Our <em>Customers</em> Say</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="reviews-track-wrap reveal">
+    <div class="reviews-track" id="reviewsTrack">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"The chocolates were absolutely amazing and so beautifully packed. My family loved every single piece. Will definitely order again!"</div>
+        <div class="review-author"><div class="review-avatar">P</div><div><div class="review-name">Priya Sharma</div><div class="review-loc">Mumbai, India</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Best homemade cake I have ever ordered. The chocolate truffle cake was rich, moist and tasted just like something a professional patisserie would make!"</div>
+        <div class="review-author"><div class="review-avatar">R</div><div><div class="review-name">Riya Kapoor</div><div class="review-loc">Delhi, India</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"The fresh laddoos had such an authentic taste — just like grandmother used to make. Ordered for Diwali and everyone was impressed!"</div>
+        <div class="review-author"><div class="review-avatar">A</div><div><div class="review-name">Ahmed Ali</div><div class="review-loc">Dubai, UAE</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Ordered a gift hamper for my parents in India from UK. Arrived perfectly packaged and they absolutely loved it. Outstanding service!"</div>
+        <div class="review-author"><div class="review-avatar">S</div><div><div class="review-name">Sana Mirza</div><div class="review-loc">London, UK</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"The dry fruit laddoos are premium quality and so healthy. Perfect for gifting. The packaging itself is so luxurious — felt like opening a jewellery box!"</div>
+        <div class="review-author"><div class="review-avatar">M</div><div><div class="review-name">Meera Nair</div><div class="review-loc">Bangalore, India</div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="slider-nav">
+    <button class="slider-btn" id="revPrevBtn">←</button>
+    <button class="slider-btn" id="revNextBtn">→</button>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="text-center reveal">
+    <div class="section-label">Visual Feast</div>
+    <h2 class="section-title">Our <em>Gallery</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format" alt="Cake" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?w=600&auto=format" alt="Chocolate" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&auto=format" alt="Cookies" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1549488497-1ba50da3b5d5?w=600&auto=format" alt="Hamper" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1607920592519-bab2a80efd8a?w=600&auto=format" alt="Laddoos" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&auto=format" alt="Dry Fruits" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&auto=format" alt="Baking" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1549312194-a2a25b8b0fe9?w=600&auto=format" alt="Sweets" loading="lazy"/>
+      <div class="gallery-overlay">🔍</div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER PROCESS -->
+<section class="order-process" id="process">
+  <div class="text-center reveal">
+    <div class="section-label">How It Works</div>
+    <h2 class="section-title">Your Order, <em>Our Care</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="process-steps">
+    <div class="step-item reveal" style="transition-delay:0.05s">
+      <div class="step-num">1</div>
+      <span class="step-icon">🛍️</span>
+      <div class="step-name">Select Product</div>
+      <div class="step-desc">Browse our collection and choose your favourite</div>
+    </div>
+    <div class="step-item reveal" style="transition-delay:0.1s">
+      <div class="step-num">2</div>
+      <span class="step-icon">📋</span>
+      <div class="step-name">Place Order</div>
+      <div class="step-desc">Contact us via form or email with your requirements</div>
+    </div>
+    <div class="step-item reveal" style="transition-delay:0.15s">
+      <div class="step-num">3</div>
+      <span class="step-icon">👩‍🍳</span>
+      <div class="step-name">Fresh Preparation</div>
+      <div class="step-desc">Your order is freshly prepared with premium ingredients</div>
+    </div>
+    <div class="step-item reveal" style="transition-delay:0.2s">
+      <div class="step-num">4</div>
+      <span class="step-icon">✅</span>
+      <div class="step-name">Quality Check</div>
+      <div class="step-desc">Rigorous quality inspection before packing</div>
+    </div>
+    <div class="step-item reveal" style="transition-delay:0.25s">
+      <div class="step-num">5</div>
+      <span class="step-icon">🎀</span>
+      <div class="step-name">Packaging</div>
+      <div class="step-desc">Gift-wrapped in luxury premium packaging</div>
+    </div>
+    <div class="step-item reveal" style="transition-delay:0.3s">
+      <div class="step-num">6</div>
+      <span class="step-icon">🚚</span>
+      <div class="step-name">Delivery</div>
+      <div class="step-desc">Safe, timely delivery to your doorstep</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="text-center reveal">
+    <div class="section-label">Got Questions?</div>
+    <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFAQ(this)">
+        <span class="faq-q-text">Do you take custom orders?</span>
+        <div class="faq-icon">+</div>
+      </div>
+      <div class="faq-a"><p>Absolutely! We love creating personalised products for weddings, birthdays, festivals, and corporate gifting. Just contact us with your requirements and we will craft something truly special for you.</p></div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:0.05s">
+      <div class="faq-q" onclick="toggleFAQ(this)">
+        <span class="faq-q-text">Is international delivery available?</span>
+        <div class="faq-icon">+</div>
+      </div>
+      <div class="faq-a"><p>Yes! We ship to USA, Canada, UK, Australia, UAE, Singapore, Germany, France and many more countries. International orders may require additional lead time and packaging for safe transit.</p></div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:0.1s">
+      <div class="faq-q" onclick="toggleFAQ(this)">
+        <span class="faq-q-text">What payment methods are accepted?</span>
+        <div class="faq-icon">+</div>
+      </div>
+      <div class="faq-a"><p>We accept UPI, bank transfers, credit/debit cards, and various digital wallets for domestic orders. For international orders, we accommodate PayPal and international bank transfers.</p></div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:0.15s">
+      <div class="faq-q" onclick="toggleFAQ(this)">
+        <span class="faq-q-text">How fresh are the products?</span>
+        <div class="faq-icon">+</div>
+      </div>
+      <div class="faq-a"><p>Every order is prepared fresh at the time of ordering. We do not maintain large pre-made stocks to ensure maximum freshness. Shelf life varies by product and will be clearly communicated with your order.</p></div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:0.2s">
+      <div class="faq-q" onclick="toggleFAQ(this)">
+        <span class="faq-q-text">Can I order gift hampers for festivals?</span>
+        <div class="faq-icon">+</div>
+      </div>
+      <div class="faq-a"><p>Yes, we specialise in festive hampers for Diwali, Eid, Christmas, Raksha Bandhan and more. Corporate bulk orders are also welcome. Contact us early to secure your spot especially during festive seasons!</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="text-center reveal">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Place Your <em>Order</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Have a question or want to place an order? We'd love to hear from you!</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <div class="section-label" style="margin-bottom:0.5rem">Contact Details</div>
+      <h3 class="section-title" style="font-size:1.8rem">Let's Create<br/><em>Something Sweet</em></h3>
+      <p style="color:rgba(245,232,208,0.6);line-height:1.8;font-size:0.9rem;margin-top:1rem">Reach out to us for orders, customizations, bulk inquiries or any questions. We respond within 24 hours.</p>
+      <div class="contact-details">
+        <div class="contact-detail-item">
+          <div class="cd-icon">✉️</div>
+          <div>
+            <div class="cd-label">Email</div>
+            <div class="cd-value"><a href="mailto:faiza.edu.2006@gmail.com">faiza.edu.2006@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <div class="cd-icon">🚚</div>
+          <div>
+            <div class="cd-label">Delivery</div>
+            <div class="cd-value">Pan India + International</div>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <div class="cd-icon">⏰</div>
+          <div>
+            <div class="cd-label">Response Time</div>
+            <div class="cd-value">Within 24 hours</div>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <div class="cd-icon">🎨</div>
+          <div>
+            <div class="cd-label">Custom Orders</div>
+            <div class="cd-value">Welcomed & Encouraged</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-wrap reveal-right">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Full name"/>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="Email address"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="tel" placeholder="+91 or international number"/>
+      </div>
+      <div class="form-group">
+        <label>Product Requirement</label>
+        <select>
+          <option value="">Select a category</option>
+          <option>Homemade Chocolates</option>
+          <option>Designer Cakes</option>
+          <option>Traditional Laddoos</option>
+          <option>Artisan Cookies</option>
+          <option>Dry Fruit Collections</option>
+          <option>Festive Gift Hampers</option>
+          <option>Custom Order</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell us about your order — quantity, occasion, delivery date, special requests..."></textarea>
+      </div>
+      <button class="btn-gold" style="width:100%;justify-content:center" onclick="submitForm(event)">✦ Send Your Order Request</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">Faiza Sultana<span>Homemade Delights</span></div>
+      <p>Handcrafted with love, every bite is a celebration. Premium homemade foods delivered across India and worldwide.</p>
+      <div class="social-icons">
+        <a href="mailto:faiza.edu.2006@gmail.com" class="social-icon" title="Email">✉</a>
+        <a href="#" class="social-icon" title="Instagram">📸</a>
+        <a href="#" class="social-icon" title="WhatsApp">💬</a>
+        <a href="#" class="social-icon" title="Facebook">📘</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#categories">Our Products</a></li>
+        <li><a href="#featured">Featured Items</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Products</div>
+      <ul class="footer-links">
+        <li><a href="#categories">Homemade Chocolates</a></li>
+        <li><a href="#categories">Designer Cakes</a></li>
+        <li><a href="#categories">Traditional Laddoos</a></li>
+        <li><a href="#categories">Artisan Cookies</a></li>
+        <li><a href="#categories">Gift Hampers</a></li>
+        <li><a href="#categories">Dry Fruit Collections</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Get In Touch</div>
+      <p style="font-size:0.82rem;color:rgba(245,232,208,0.55);line-height:1.8">For orders, customizations and enquiries:</p>
+      <a href="mailto:faiza.edu.2006@gmail.com" style="display:block;margin-top:0.8rem;color:var(--gold);font-size:0.82rem;word-break:break-all">faiza.edu.2006@gmail.com</a>
+      <div style="margin-top:1.5rem;font-size:0.75rem;color:rgba(245,232,208,0.4)">🇮🇳 Pan India Delivery<br/>✈️ International Shipping Available</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Faiza Sultana Homemade Delights. All rights reserved.</div>
+    <div class="footer-love">Made with <span>♥</span> and premium ingredients</div>
+  </div>
+</footer>
+
+<script>
+// ===== LOADER =====
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('hide');
+    document.querySelector('.hero-scroll').style.opacity = '1';
+  }, 2200);
+});
+
+// ===== CURSOR =====
+const cur = document.getElementById('cursor'), ring = document.getElementById('cursor-ring');
+let mx=0, my=0, rx=0, ry=0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+function animCur() {
+  cur.style.left = mx+'px'; cur.style.top = my+'px';
+  rx += (mx-rx)*0.12; ry += (my-ry)*0.12;
+  ring.style.left = rx+'px'; ring.style.top = ry+'px';
+  requestAnimationFrame(animCur);
+}
+animCur();
+document.querySelectorAll('a,button,.cat-card,.product-card,.why-card,.gallery-item,.faq-q,.review-card').forEach(el => {
+  el.addEventListener('mouseenter', () => document.body.classList.add('cursor-expand'));
+  el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-expand'));
+});
+
+// ===== SPARKLES ON CLICK =====
+document.addEventListener('click', e => {
+  for(let i=0;i<6;i++){
+    const s = document.createElement('div');
+    s.className='sparkle';
+    s.style.cssText=`left:${e.clientX}px;top:${e.clientY}px;position:fixed;pointer-events:none;z-index:99999;font-size:${8+Math.random()*10}px;transform:translate(${(Math.random()-0.5)*60}px,${(Math.random()-0.5)*60}px)`;
+    s.textContent = ['✦','★','✿','◆','●','✸'][Math.floor(Math.random()*6)];
+    s.style.color = ['#c9933a','#e8b86d','#c97a6a','#f5d58a'][Math.floor(Math.random()*4)];
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),1200);
+  }
+});
+
+// ===== PARTICLES =====
+const canvas = document.getElementById('particles-canvas');
+const ctx = canvas.getContext('2d');
+let W, H, pts=[];
+function resize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight;}
+resize(); window.addEventListener('resize',resize);
+for(let i=0;i<60;i++) pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.2+.3,a:Math.random()*.4+.1,life:0,ml:150+Math.random()*250});
+function drawPts(){
+  ctx.clearRect(0,0,W,H);
+  pts.forEach(p=>{
+    p.x+=p.vx;p.y+=p.vy;p.life++;
+    if(p.life>p.ml){p.x=Math.random()*W;p.y=Math.random()*H;p.life=0;}
+    const a=p.a*(1-p.life/p.ml);
+    ctx.save();ctx.globalAlpha=a;ctx.fillStyle='#c9933a';
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();ctx.restore();
+  });
+  requestAnimationFrame(drawPts);
+}
+drawPts();
+
+// ===== NAV SCROLL =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  navbar.classList.toggle('scrolled',window.scrollY>60);
+  const prog=document.getElementById('progress-bar');
+  prog.style.width=(window.scrollY/(document.body.scrollHeight-window.innerHeight)*100)+'%';
+  const bt=document.getElementById('back-top');
+  bt.classList.toggle('show',window.scrollY>400);
+});
+
+// ===== REVEAL =====
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:0.12});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-zoom').forEach(el=>io.observe(el));
+
+// ===== THEME =====
+const themeBtn = document.getElementById('themeToggle');
+themeBtn.addEventListener('click',()=>{
+  const html=document.documentElement;
+  const isDark=html.getAttribute('data-theme')==='dark';
+  html.setAttribute('data-theme',isDark?'light':'dark');
+  themeBtn.textContent=isDark?'🌙':'☀️';
+});
+
+// ===== MOBILE MENU =====
+function toggleMobile(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMobile(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// ===== SLIDER: PRODUCTS =====
+let pIdx=0;
+const pTrack=document.getElementById('productsTrack');
+function updateProducts(){
+  const cardW=pTrack.children[0].offsetWidth+24;
+  const max=pTrack.children.length-Math.floor(pTrack.parentElement.offsetWidth/(cardW));
+  pIdx=Math.max(0,Math.min(pIdx,max));
+  pTrack.style.transform=`translateX(-${pIdx*cardW}px)`;
+}
+document.getElementById('nextBtn').addEventListener('click',()=>{pIdx++;updateProducts();});
+document.getElementById('prevBtn').addEventListener('click',()=>{pIdx--;updateProducts();});
+
+// ===== SLIDER: REVIEWS =====
+let rIdx=0;
+const rTrack=document.getElementById('reviewsTrack');
+function updateReviews(){
+  const cW=rTrack.children[0].offsetWidth+24;
+  const max=rTrack.children.length-Math.floor(rTrack.parentElement.offsetWidth/(cW));
+  rIdx=Math.max(0,Math.min(rIdx,max));
+  rTrack.style.transform=`translateX(-${rIdx*cW}px)`;
+}
+document.getElementById('revNextBtn').addEventListener('click',()=>{rIdx++;updateReviews();});
+document.getElementById('revPrevBtn').addEventListener('click',()=>{rIdx--;updateReviews();});
+// auto-advance reviews
+setInterval(()=>{
+  rIdx++;
+  if(rIdx>rTrack.children.length-2) rIdx=0;
+  updateReviews();
+},4000);
+
+// ===== FAQ =====
+function toggleFAQ(el){
+  const item=el.parentElement;
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+}
+
+// ===== LIGHTBOX =====
+function openLightbox(el){
+  const src=el.querySelector('img').src;
+  document.getElementById('lightbox-img').src=src;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('open');
+}
+document.getElementById('lightbox').addEventListener('click',e=>{
+  if(e.target===document.getElementById('lightbox')) closeLightbox();
+});
+
+// ===== FORM SUBMIT =====
+function submitForm(e){
+  e.preventDefault();
+  const btn=e.target;
+  btn.textContent='✦ Message Sent!';
+  btn.style.background='linear-gradient(135deg,#2d7a3a,#4caf6a)';
+  setTimeout(()=>{
+    btn.textContent='✦ Send Your Order Request';
+    btn.style.background='';
+  },3000);
+}
+
+// ===== TILT EFFECT =====
+document.querySelectorAll('.cat-card,.product-card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`translateY(-8px) rotateX(${-y*8}deg) rotateY(${x*8}deg)`;
+  });
+  card.addEventListener('mouseleave',()=>{
+    card.style.transform='';
+    card.style.transition='transform 0.5s';
+  });
+});
+</script>
+</body>
+</html>
